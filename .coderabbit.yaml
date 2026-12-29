@@ -1,0 +1,16 @@
+language: "en-US"
+chat:
+  allow_non_org_members: false
+reviews:
+  profile: "chill"
+  auto_review:
+    enabled: true
+    drafts: false
+
+
+
+
+
+
+
+
